@@ -64,4 +64,4 @@ git clone https://github.com/Peter1384345/csp-s-first-round.git
 
 ## License
 
-本仓库的页面与整理文档以 [MIT License](./LICENSE) 开源；`papers/` 目录下的试题版权归 CCF 及原作者所有，仅限学习用途。
+本仓库的页面与整理文档以 [MIT + No Capture License (MITNC-1.1)](./LICENSE) 开源；`papers/` 目录下的试题版权归 CCF 及原作者所有，仅限学习用途。
